@@ -1,0 +1,16 @@
+current directory: /Users/phamhongan/ANPHAM/Ruby/PERSON/pdf_merger_api/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+/Users/phamhongan/.rvm/rubies/ruby-2.7.8/bin/ruby -I /Users/phamhongan/.rvm/rubies/ruby-2.7.8/lib/ruby/2.7.0 -r ./siteconf20260410-61123-js8hsb.rb extconf.rb
+creating Makefile
+
+current directory: /Users/phamhongan/ANPHAM/Ruby/PERSON/pdf_merger_api/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" clean
+
+current directory: /Users/phamhongan/ANPHAM/Ruby/PERSON/pdf_merger_api/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR="
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/phamhongan/ANPHAM/Ruby/PERSON/pdf_merger_api/vendor/bundle/ruby/2.7.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" install
+/usr/local/opt/coreutils/bin/ginstall -c -m 0755 debug.bundle ./.gem.20260410-61123-ylz8y9/debug
